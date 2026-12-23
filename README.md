@@ -7,12 +7,19 @@ A small machine learning for control systems project that trains a feedforward n
 
 ## Files
 File | Purpose 
+
 main_DubinsCar.py | Generates data, trains and evaluates the model, and plots trajectories
+
 dynamics.py | Implements the analytical discrete-time car dynamics
+
 dataset.py | Samples states and controls and computes next-state targets
+
 neural_network.py | Defines the feedforward prediction model
+
 regions.py | Defines rectangular state and control regions
+
 plotting.py | Provides environment and trajectory plots
+
 
 ## Model and evaluation
 
